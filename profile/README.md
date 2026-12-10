@@ -14,7 +14,7 @@
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| **NadiVPN** | High-speed, privacy-centric VPN client engineered for zero-logs transport across Desktop, Mobile & Android TV. | 🚀 Active (closed beta) |
+| **NadiVPN** | High-speed, privacy-centric VPN client engineered for zero-logs transport across Desktop, Mobile & Android TV. | 🚀 Active (beta) |
 | **CrashWise** | Autonomous AI-powered fuzzing, crash triage, and vulnerability analysis platform. | 🧪 Active |
 
 ---
